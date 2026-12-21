@@ -1,75 +1,112 @@
-<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/vjxkulhari/SpeedLoad/screenshots/Header-Dark.png">
+  <img width="100%" src="https://raw.githubusercontent.com/vjxkulhari/SpeedLoad/screenshots/Header-Light.png" alt="SpeedLoad — Video and audio downloads for Windows">
+</picture>
 
-# SpeedLoad
+<p align="center">
+  <a href="https://github.com/vjxkulhari/SpeedLoad/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/vjxkulhari/SpeedLoad?style=flat-square&amp;label=Release&amp;color=8855d5"></a>
+  <img alt="Windows 10 and 11 x64" src="https://img.shields.io/badge/Windows_10_%2F_11-x64-2672cb?style=flat-square">
+  <a href="LICENSE"><img alt="Repository license MIT" src="https://img.shields.io/badge/Repository_license-MIT-238560?style=flat-square"></a>
+</p>
 
-**Video and audio downloads for Windows**
+<p align="center">
+  <strong>Save a playlist, choose a video resolution, or keep just the audio.</strong><br>
+  SpeedLoad brings format selection, download history and activity into one Windows app.
+</p>
 
-Choose a resolution, save a playlist, or extract audio from a link.
+<p align="center">
+  <a href="https://github.com/vjxkulhari/SpeedLoad/releases/latest/download/SpeedLoad-Setup.exe"><img height="36" alt="Download SpeedLoad for Windows" src="https://img.shields.io/badge/Download_for_Windows-Setup.exe-7544c7?style=for-the-badge&amp;labelColor=292339"></a>
+</p>
 
-[![Download SpeedLoad Setup](https://img.shields.io/badge/Download%20for%20Windows-Setup.exe-7946CD?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/vjxkulhari/SpeedLoad/releases/download/v1.0.0/SpeedLoad-Setup.exe)
+<p align="center">
+  <a href="#installation">Installation</a> &nbsp; · &nbsp;
+  <a href="#quick-start">Quick start</a> &nbsp; · &nbsp;
+  <a href="https://github.com/vjxkulhari/SpeedLoad/releases/latest">Release notes</a> &nbsp; · &nbsp;
+  <a href="https://github.com/vjxkulhari/SpeedLoad/issues/new">Report an issue</a>
+</p>
 
-**v1.0.0** &nbsp; · &nbsp; Windows 10 / 11 &nbsp; · &nbsp; x64 &nbsp; · &nbsp; 110 MiB
-
-[Release notes](https://github.com/vjxkulhari/SpeedLoad/releases/tag/v1.0.0) &nbsp; · &nbsp; [Installation](#installation) &nbsp; · &nbsp; [Report an issue](https://github.com/vjxkulhari/SpeedLoad/issues/new)
-
-</div>
-
-## Get started
-
-1. **Paste a link.** Use a video or playlist URL from YouTube, Instagram, Reddit, Facebook or another supported site.
-2. **Choose the format.** Select the best available quality, pick a resolution or save audio only.
-3. **Save to your PC.** Choose a folder, start the download and track it in History.
-
-Site access and available formats vary. Only download content you have permission to save.
-
-## Home screen
-
-Paste a link in the search bar, choose a tool from the sidebar, or check recent activity on the right.
-
-| Dark mode | Light mode |
-| :---: | :---: |
-| [![SpeedLoad Home in dark mode](https://raw.githubusercontent.com/vjxkulhari/SpeedLoad/screenshots/Home-Dark.png)](https://raw.githubusercontent.com/vjxkulhari/SpeedLoad/screenshots/Home-Dark.png) | [![SpeedLoad Home in light mode](https://raw.githubusercontent.com/vjxkulhari/SpeedLoad/screenshots/Home-Light.png)](https://raw.githubusercontent.com/vjxkulhari/SpeedLoad/screenshots/Home-Light.png) |
-
-*Select a screenshot to view it at full size.*
-
-## Updates and storage
-
-Select **Check for Updates** under **Activity & Tools** or in **Updates**. When a newer stable release is available, select **View Release** to open it on GitHub. The yt-dlp update check is separate.
-
-The installer uses Windows file compression on supported NTFS drives. Disk use varies by drive. Allow at least 400 MiB of free space for the app, plus space for downloads.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/vjxkulhari/SpeedLoad/screenshots/Home-Dark.png">
+  <img width="100%" src="https://raw.githubusercontent.com/vjxkulhari/SpeedLoad/screenshots/Home-Light.png" alt="SpeedLoad Home with a search field, navigation sidebar and Activity &amp; Tools panel">
+</picture>
+<p align="center">
+  View Home at full size &nbsp; · &nbsp;
+  <a href="https://raw.githubusercontent.com/vjxkulhari/SpeedLoad/screenshots/Home-Dark.png">Dark mode</a> &nbsp; / &nbsp;
+  <a href="https://raw.githubusercontent.com/vjxkulhari/SpeedLoad/screenshots/Home-Light.png">Light mode</a>
+</p>
 
 ## Installation
 
-[Download SpeedLoad-Setup.exe](https://github.com/vjxkulhari/SpeedLoad/releases/download/v1.0.0/SpeedLoad-Setup.exe), run the installer and open **SpeedLoad** from the Start menu. Setup installs for the current Windows user and offers an optional desktop shortcut. Microsoft Edge WebView2 is required.
+1. Download [**SpeedLoad-Setup.exe**](https://github.com/vjxkulhari/SpeedLoad/releases/latest/download/SpeedLoad-Setup.exe) from the latest release.
+2. Run the installer. Choose whether to add a desktop shortcut.
+3. Open **SpeedLoad** from the Windows Start menu.
 
-Already using the first v1.0.0 build? Close SpeedLoad and run the refreshed installer in the same folder to get the smaller installation, updated profile artwork and manual GitHub update check. The version number stays at v1.0.0.
+| Requirement | Details |
+| --- | --- |
+| Operating system | Windows 10 or 11, 64-bit |
+| Runtime | Microsoft Edge WebView2 |
+| Storage | Allow 400 MiB for the app, plus space for your downloads |
+| Installation | Current Windows user |
 
 <details>
-<summary><strong>Verify the installer</strong></summary>
+<summary><strong>Verify the installer before running it</strong></summary>
 
-The installer is unsigned. In PowerShell, open the folder containing your download and run
+The installer is unsigned. Open PowerShell in the download folder and run
 
 ```powershell
 Get-FileHash .\SpeedLoad-Setup.exe -Algorithm SHA256
 ```
 
-Compare the result with the SHA-256 value in the [release notes](https://github.com/vjxkulhari/SpeedLoad/releases/tag/v1.0.0).
+Compare the result with the SHA-256 checksum in the [release notes](https://github.com/vjxkulhari/SpeedLoad/releases/latest). If the values differ, discard the file and download it again from the official release.
+
+</details>
+
+## Quick start
+
+| To do this | In SpeedLoad |
+| --- | --- |
+| Find a video | Press **Ctrl + K** on Home and paste a link or enter search keywords. |
+| Save video | Select the highest available quality or choose a specific resolution and container. |
+| Extract audio | Select audio only and choose the output format. |
+| Save a playlist | Paste the playlist link and select the entries you want to download. |
+| Review downloads | Open **History** for previous downloads or **Stats** for activity over time. |
+
+SpeedLoad supports links from YouTube, Instagram, Reddit and Facebook. Available formats depend on the site and your access. Only download material you have permission to save.
+
+## Updates and support
+
+**SpeedLoad** · Select **Check for Updates** in **Activity & Tools**. When a newer stable version is available, choose **View Release** to open it on GitHub.
+
+**Download engine** · Use **Check yt-dlp** to check the extraction engine separately.
+
+<details>
+<summary><strong>Already using the first v1.0.0 build?</strong></summary>
+
+The smaller installer kept the same version number. Close SpeedLoad and run the refreshed installer in the same folder to get the new build. The installer uses Windows file compression on supported NTFS drives.
 
 </details>
 
 <details>
-<summary><strong>Uninstall SpeedLoad</strong></summary>
+<summary><strong>Report a problem or uninstall</strong></summary>
 
-Open Windows Settings → Apps, select SpeedLoad and choose Uninstall.
+[Open an issue](https://github.com/vjxkulhari/SpeedLoad/issues/new) with your Windows version, the affected site and steps to reproduce the problem. Remove cookies, private links and personal file paths from screenshots and logs.
+
+To uninstall, open **Windows Settings → Apps**, select **SpeedLoad** and choose **Uninstall**.
 
 </details>
 
-## Support
+## License and credits
 
-[Open an issue](https://github.com/vjxkulhari/SpeedLoad/issues/new) with your Windows version, the affected site and steps to reproduce the problem. Remove private links, cookies and personal information from screenshots or logs.
+[MIT License](LICENSE) · Copyright © 2026 Vishal Kulhari
+
+The MIT license covers the original material in this repository. The Windows installer includes a desktop core adapted from work by Insider4x4 / Bhargav and third-party tools including [yt-dlp](https://github.com/yt-dlp/yt-dlp), [FFmpeg](https://ffmpeg.org/), [MKVToolNix](https://mkvtoolnix.download/), [aria2](https://github.com/aria2/aria2) and [Deno](https://deno.com/). These components retain their own licenses. See `NOTICES.txt` in the installation folder for credits.
+
+This repository distributes Windows releases. Application source code is not included.
 
 ---
 
-Maintained by [vjxkulhari](https://github.com/vjxkulhari). The desktop core is adapted from work by Insider4x4 / Bhargav. Component credits are in the installed `NOTICES.txt`.
-
-This is a release-only repository. GitHub’s automatic source archives contain the README. Use **SpeedLoad-Setup.exe** to install the app.
+<p align="center">
+  Maintained by <a href="https://github.com/vjxkulhari"><strong>Vishal Kulhari</strong></a> &nbsp; · &nbsp;
+  <a href="https://vjxkulhari.netlify.app/">Portfolio</a> &nbsp; · &nbsp;
+  <a href="https://www.linkedin.com/in/vjxkulhari/">LinkedIn</a>
+</p>
