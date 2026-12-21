@@ -8,7 +8,7 @@ Choose a resolution, save a playlist, or extract audio from a link.
 
 [![Download SpeedLoad Setup](https://img.shields.io/badge/Download%20for%20Windows-Setup.exe-7946CD?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/vjxkulhari/SpeedLoad/releases/download/v1.0.0/SpeedLoad-Setup.exe)
 
-**v1.0.0** &nbsp; · &nbsp; Windows 10 / 11 &nbsp; · &nbsp; x64 &nbsp; · &nbsp; 149 MB
+**v1.0.0** &nbsp; · &nbsp; Windows 10 / 11 &nbsp; · &nbsp; x64 &nbsp; · &nbsp; 110 MiB
 
 [Release notes](https://github.com/vjxkulhari/SpeedLoad/releases/tag/v1.0.0) &nbsp; · &nbsp; [Installation](#installation) &nbsp; · &nbsp; [Report an issue](https://github.com/vjxkulhari/SpeedLoad/issues/new)
 
@@ -32,11 +32,17 @@ Switch between purple accents in dark mode and orange accents in light mode. The
 
 *Select a screenshot to view it at full size.*
 
+## Updates and storage
+
+Select **Check for Updates** under **Activity & Tools** or in **Updates**. When a newer stable release is available, select **View Release** to open it on GitHub. The yt-dlp update check is separate.
+
+The installer uses Windows file compression on supported NTFS drives. Disk use varies by drive. Allow at least 400 MiB of free space for the app, plus space for downloads.
+
 ## Installation
 
 [Download SpeedLoad-Setup.exe](https://github.com/vjxkulhari/SpeedLoad/releases/download/v1.0.0/SpeedLoad-Setup.exe), run the installer and open **SpeedLoad** from the Start menu. Setup installs for the current Windows user and offers an optional desktop shortcut. Microsoft Edge WebView2 is required.
 
-Already using the first v1.0.0 build? Close SpeedLoad and run the refreshed installer in the same folder to get the new artwork.
+Already using the first v1.0.0 build? Close SpeedLoad and run the refreshed installer in the same folder to get the smaller installation, updated profile artwork and manual GitHub update check. The version number stays at v1.0.0.
 
 <details>
 <summary><strong>Verify the installer</strong></summary>
