@@ -22,13 +22,13 @@ Choose a resolution, save a playlist, or extract audio from a link.
 
 Site access and available formats vary. Only download content you have permission to save.
 
-## Inside SpeedLoad
+## Home screen
 
-Switch between purple accents in dark mode and orange accents in light mode. The developer banner is included in the app and works offline.
+Paste a link in the search bar, choose a tool from the sidebar, or check recent activity on the right.
 
 | Dark mode | Light mode |
 | :---: | :---: |
-| [![Developer profile in dark mode](https://github.com/vjxkulhari/SpeedLoad/releases/download/v1.0.0/SpeedLoad-Profile.png)](https://github.com/vjxkulhari/SpeedLoad/releases/download/v1.0.0/SpeedLoad-Profile.png) | [![Developer profile in light mode](https://github.com/vjxkulhari/SpeedLoad/releases/download/v1.0.0/SpeedLoad-Light.png)](https://github.com/vjxkulhari/SpeedLoad/releases/download/v1.0.0/SpeedLoad-Light.png) |
+| [![SpeedLoad Home in dark mode](https://raw.githubusercontent.com/vjxkulhari/SpeedLoad/screenshots/Home-Dark.png)](https://raw.githubusercontent.com/vjxkulhari/SpeedLoad/screenshots/Home-Dark.png) | [![SpeedLoad Home in light mode](https://raw.githubusercontent.com/vjxkulhari/SpeedLoad/screenshots/Home-Light.png)](https://raw.githubusercontent.com/vjxkulhari/SpeedLoad/screenshots/Home-Light.png) |
 
 *Select a screenshot to view it at full size.*
 
